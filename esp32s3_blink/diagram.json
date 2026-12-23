@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "author": "Staryyc",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-s3-devkitc-1", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": -40,
+      "left": 120,
+      "attrs": { "color": "red", "label": "GPIO5" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 20,
+      "left": 120,
+      "attrs": { "value": "330" }
+    }
+  ],
+  "connections": [
+    [ "esp:TX0", "serialmon:TX0", "green", "hidden" ],
+    [ "esp:RX0", "serialmon:RX0", "green", "hidden" ],
+    [ "led1:A", "r1:1", "red", [] ],
+    [ "r1:2", "esp:5", "green", [] ],
+    [ "led1:C", "esp:GND.1", "black", [] ]
+  ]
+}

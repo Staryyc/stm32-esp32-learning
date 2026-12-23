@@ -1,0 +1,7 @@
+# wokwi.toml —— 本地编译产物供仿真用
+# (方式1: wokwi.com 网页直接粘代码即可, 不需要本文件
+#  方式2: VSCode 装 "Wokwi Simulator" 插件时读本文件加载本地固件)
+[wokwi]
+version = 1
+elf = "build/esp32s3_blink.ino.elf"
+firmware = "build/esp32s3_blink.ino.bin"
